@@ -61,7 +61,7 @@ style.css --> Styling for layout and responsiveness
 ✅ Live Demo
 
 Click here to view
- (https://infinity-google-homepage.netlify.app/)
+ (https://24031997-google-homepage.netlify.app/)
 
 ---
 
